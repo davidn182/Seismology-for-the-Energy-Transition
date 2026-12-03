@@ -1,6 +1,6 @@
 # SET 2027 · Seismology for the Energy Transition
 
-Website for the SET 2027 workshop, 12–14 May 2027, Delft University of Technology.
+Website for the SET 2027 workshop, 10–12 May 2027, Delft University of Technology.
 Live at https://set-2027.com/
 
 ## Structure
